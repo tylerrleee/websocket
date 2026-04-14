@@ -1,10 +1,9 @@
 import { initializeApp } from "firebase/app";
 import { getFirestore } from "firebase/firestore";
 
-const FIREBASE_API_KEY = process.env.FIREBASE_API_KEY;
 
 const firebaseConfig = {
-  apiKey: FIREBASE_API_KEY,
+  apiKey: process.env.FIREBASE_API_KEY,
   authDomain: "webchat-iot-fa057.firebaseapp.com",
   projectId: "webchat-iot-fa057",
   storageBucket: "webchat-iot-fa057.firebasestorage.app",

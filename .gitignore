@@ -2,3 +2,7 @@ node_modules
 chat.db
 .env
 .DS_Store
+
+misc.md
+
+arduino

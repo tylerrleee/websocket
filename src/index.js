@@ -3,11 +3,13 @@ import { Server } from 'socket.io';
 import cors from 'cors';
 import { isToxic } from './utils/toxicity_check.js';
 import dotenv from 'dotenv';
+dotenv.config();
+
+
 import { db } from './config/firebase-config.js';
 import { collection, addDoc, query, orderBy, limit, getDocs, serverTimestamp } from 'firebase/firestore';
 
 
-dotenv.config();
 const PORT = process.env.PORT;
 
 // App setup
