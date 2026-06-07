@@ -26,7 +26,6 @@ const esp32Config = {
   databaseURL     : process.env.ESP32_DATABASE_URL  
 };
 
-// Initialize Firebase
 const app = initializeApp(firebaseConfig, 'webchat');
 const esp32App = initializeApp(esp32Config, 'esp32');
 

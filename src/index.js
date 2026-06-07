@@ -21,7 +21,6 @@ app.use(express.static('public')); // access frontend
 
 // Set up Ollama
 const modelName = "minimax-m2.7:cloud";
-
 const ollama = new Ollama({ host: 'http://localhost:11434' });
 
 // Summarize Helper : fetch last N messages from Firestore for context
